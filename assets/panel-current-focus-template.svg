@@ -1,6 +1,6 @@
 <svg width="1120" height="320" viewBox="0 0 1120 320" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="title desc">
 <title id="title">Current focus</title>
-<desc id="desc">small tools, defensible notes, durable surfaces</desc>
+<desc id="desc">Advancing Django knowledge and building increasingly complex applications</desc>
 
 
 <defs>
@@ -47,10 +47,10 @@
 <path class="dash" filter="url(#glow)" d="M56 238 C 176 184, 314 304, 476 224 S 750 160, 916 232 S 970 290, 1056 210" stroke="url(#routeA)" stroke-width="2.5" fill="none"/>
 <text x="78" y="78" class="mono" fill="#a3e635" font-size="15" letter-spacing="2.4">NOW</text>
 <text x="78" y="124" class="sans" fill="#f8fafc" font-size="42" font-weight="850">Current focus</text>
-<text x="78" y="150" class="mono" fill="#9fb0c7" font-size="18">small tools, defensible notes, durable surfaces</text>
-<text x="78" y="174" class="mono" fill="#d7e2f0" font-size="18">• Replace this with the first thing you are actively working on.</text>
-<text x="78" y="208" class="mono" fill="#d7e2f0" font-size="18">• Replace this with the second thing you want visitors to notice.</text>
-<text x="78" y="242" class="mono" fill="#d7e2f0" font-size="18">• Replace this with the third thing that defines your current direction.</text>
+<text x="78" y="150" class="mono" fill="#9fb0c7" font-size="18">Deepening Django expertise through practical, scalable applications</text>
+<text x="78" y="174" class="mono" fill="#d7e2f0" font-size="18">• Designing robust models, reusable components, and clean application architectures.</text>
+<text x="78" y="208" class="mono" fill="#d7e2f0" font-size="18">• Exploring authentication, APIs, permissions, MySQL, and deployment workflows.</text>
+<text x="78" y="242" class="mono" fill="#d7e2f0" font-size="18">• Building more advanced, maintainable systems for real-world business needs.</text>
 <g class="pulse" transform="translate(908 90)">
   <rect width="120" height="82" rx="24" fill="#091324" stroke="#a3e635" stroke-opacity=".46"/>
   <path d="M28 40 h20 l8 -20 l16 42 l10 -22 h24" stroke="#a3e635" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>

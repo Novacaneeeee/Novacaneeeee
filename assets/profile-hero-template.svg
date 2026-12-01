@@ -1,6 +1,6 @@
 <svg width="1120" height="360" viewBox="0 0 1120 360" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="title desc">
-<title id="title">Your Name / your-handle</title>
-<desc id="desc">defensive research · local tooling · publishing systems</desc>
+<title id="title">Novacane / Django developer</title>
+<desc id="desc">17-year-old developer from Cyprus studying at ESTEE Larnakas</desc>
 
 
 <defs>
@@ -50,12 +50,11 @@
   <circle cx="948" cy="236" r="4.5" fill="#7dd3fc"/>
   <circle cx="764" cy="194" r="4.5" fill="#f97316"/>
 </g>
-<text x="72" y="88" class="mono" fill="#7dd3fc" font-size="15" letter-spacing="2.6">~/profile</text>
-<text x="72" y="144" class="sans" fill="#f8fafc" font-size="58" font-weight="900">Your Name / your-handle</text>
-<text x="72" y="178" class="mono" fill="#a5b7ce" font-size="22">defensive research · local tooling · publishing systems</text>
-<text x="72" y="186" class="mono" fill="#eef5ff" font-size="17">Building practical software for real constraints.</text>
-<text x="72" y="220" class="mono" fill="#eef5ff" font-size="17">Automating the complex. Engineering clean systems.</text>
-<text x="72" y="254" class="mono" fill="#eef5ff" font-size="17">Public-interest technical work, writing workflows, and maintainable repositories.</text>
+<text x="72" y="88" class="mono" fill="#7dd3fc" font-size="15" letter-spacing="2.6">~/novacane</text>
+<text x="72" y="144" class="sans" fill="#f8fafc" font-size="58" font-weight="900">Novacane</text>
+<text x="72" y="178" class="mono" fill="#a5b7ce" font-size="22">17-year-old Django developer · Cyprus</text>
+<text x="72" y="210" class="mono" fill="#eef5ff" font-size="17">Building practical web applications and database-driven systems.</text>
+<text x="72" y="244" class="mono" fill="#eef5ff" font-size="17">Currently studying software development at ESTEE Larnakas.</text>
 <g class="pulse" transform="translate(930 86)">
   <rect width="120" height="120" rx="32" fill="#07111f" stroke="#7dd3fc" stroke-opacity=".46"/>
   <circle cx="60" cy="60" r="36" stroke="#a3e635" stroke-opacity=".3"/>
