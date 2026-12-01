@@ -1,134 +1,147 @@
-<div align="center">
+<!--
+Repository page strategy:
+- Use self-contained SVGs for the visual system.
+- Keep the README readable, keyword-rich, and practical for SEO.
+-->
 
-<img src="https://capsule-render.vercel.app/api?type=waving&height=260&color=0:7F00FF,50:3A47D5,100:00D2FF&text=Novacane&fontSize=64&fontColor=ffffff&fontAlignY=38&desc=Flutter%20Developer%20%7C%20Dart%20%7C%20Mobile%20App%20Development&descAlignY=62&descSize=19&animation=twinkling" width="100%" alt="Novacane Banner"/>
-
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&duration=2800&pause=800&color=00D2FF&center=true&vCenter=true&width=850&height=55&lines=Welcome+to+my+GitHub+profile%21+%F0%9F%91%8B;Flutter+%26+Dart+Developer+%F0%9F%93%B1;Building+modern%2C+scalable%2C+user-friendly+apps;Clean+code+%E2%80%A2+Good+architecture+%E2%80%A2+Maintainable+solutions+%E2%9C%A8;Always+Learning.+Always+Building.+%F0%9F%9A%80" alt="Typing introduction"/>
-
-<p>
-<img src="https://komarev.com/ghpvc/?username=Novacane&style=for-the-badge&color=7F00FF&label=PROFILE+VIEWS" alt="Profile views"/>
-<img src="https://img.shields.io/badge/Focus-Flutter%20Development-02569B?style=for-the-badge&logo=flutter&logoColor=white" alt="Flutter"/>
-<img src="https://img.shields.io/badge/Language-Dart-0175C2?style=for-the-badge&logo=dart&logoColor=white" alt="Dart"/>
-<img src="https://img.shields.io/badge/Open%20to-Opportunities-3ECF8E?style=for-the-badge" alt="Open to opportunities"/>
+<p align="center">
+  <img src="./assets/repo-hero.svg" width="100%" alt="Profile Signal Kit hero banner" />
 </p>
 
-<img src="https://raw.githubusercontent.com/Novacane/Novacane/assets/terminal.svg?v=2" width="100%" alt="Novacane - Flutter Developer from Egypt. 1 year of hands-on Flutter experience. Studied 5 years at I-Tech school. Flutter, Dart and OOP, BLoC/Cubit and Provider, HTTP/Dio, Hive/SharedPreferences, Clean Architecture, Firebase/Supabase."/>
+<p align="center">
+  <img src="./assets/badge-strip.svg" width="100%" alt="Feature badge strip" />
+</p>
 
-</div>
+<p align="center">
+  <a href="#quick-start">Quick start</a> ·
+  <a href="#what-you-get">What you get</a> ·
+  <a href="#template-files">Template files</a> ·
+  <a href="#who-this-is-for">Who this is for</a>
+</p>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&height=110&color=0:7F00FF,50:3A47D5,100:00D2FF&text=About%20Me&fontSize=36&fontColor=ffffff&fontAlignY=42&animation=fadeIn" width="100%" alt="About Me"/>
+# Profile Signal Kit
 
-<div align="center">
-<img src="https://raw.githubusercontent.com/Novacane/Novacane/assets/about.svg" width="100%" alt="Flutter and Dart developer, strong OOP, BLoC Cubit Provider, HTTP and Dio, Firebase and Supabase, Hive and SharedPreferences, Clean Architecture and SOLID, always learning"/>
-</div>
+**Profile Signal Kit** is an **animated GitHub Profile README template** and **SVG asset system** for people who want a beautiful GitHub profile README without relying on custom CSS, fragile Markdown tables, or local previews that GitHub cannot reproduce.
 
-<img src="https://capsule-render.vercel.app/api?type=waving&height=110&color=0:7F00FF,50:3A47D5,100:00D2FF&text=Tech%20Stack&fontSize=36&fontColor=ffffff&fontAlignY=42&animation=fadeIn" width="100%" alt="Tech Stack"/>
+It helps you build an **aesthetic GitHub profile**, **cool GitHub profile README**, **developer portfolio README**, or **profile README starter** with:
 
-<div align="center">
+- animated SVG hero banners
+- section dividers
+- project cards
+- current focus panels
+- working style panels
+- image frames
+- starter templates
+- repository SEO guidance
 
-<img src="https://raw.githubusercontent.com/Novacane/Novacane/assets/orbit.svg" width="100%" alt="Flutter, Dart, BLoC, Cubit, Provider, Firebase, Supabase, Hive, Dio, REST API, Clean Architecture"/>
-<img src="https://raw.githubusercontent.com/Novacane/Novacane/assets/marquee.svg" width="100%" alt="Flutter, Dart, BLoC, Cubit, Provider, REST API, Dio, HTTP, Firebase, Supabase, Hive, SharedPreferences, OOP, SOLID, Clean Architecture, Git, GitHub, VS Code"/>
+This starter is built for GitHub's actual README renderer. It is designed to look good in **GitHub light mode** and **GitHub dark mode** by keeping the core design inside self-contained SVG files.
 
-<br/>
+The core idea is simple: GitHub controls the page around your README, so this kit puts the visual system inside local SVG assets: hero banners, project cards, dividers, focus panels, working style panels, and a stable SVG README banner.
 
-<img src="https://skillicons.dev/icons?i=flutter,dart,androidstudio,firebase,supabase,postman,git,github,vscode,figma&theme=dark&perline=10" alt="Flutter Dart Android Studio Firebase Supabase Postman Git GitHub VS Code Figma"/>
+<p align="center">
+  <img src="./assets/divider-calm.svg" width="100%" alt="" />
+</p>
 
-</div>
+## What you get
 
-<img src="https://capsule-render.vercel.app/api?type=waving&height=110&color=0:7F00FF,50:3A47D5,100:00D2FF&text=Under%20The%20Hood&fontSize=36&fontColor=ffffff&fontAlignY=42&animation=fadeIn" width="100%" alt="Under The Hood"/>
+<p align="center">
+  <img src="./assets/section-selected-work.svg" width="100%" alt="Selected work section banner" />
+</p>
 
-<div align="center">
-<img src="./images/flutter-widget-tree.svg" width="100%" alt="Animated Flutter widget tree: MaterialApp, Scaffold, AppBar, ListView, FAB and FoodCard build themselves while a phone UI and the Dart code appear in sync"/>
-</div>
+<p align="center">
+  <img src="./assets/card-project-template-a.svg" width="49%" alt="Project card template A" />
+  <img src="./assets/card-project-template-b.svg" width="49%" alt="Project card template B" />
+</p>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&height=110&color=0:7F00FF,50:3A47D5,100:00D2FF&text=GitHub%20Dashboard&fontSize=36&fontColor=ffffff&fontAlignY=42&animation=fadeIn" width="100%" alt="GitHub Dashboard"/>
+<p align="center">
+  <img src="./assets/card-project-template-c.svg" width="49%" alt="Project card template C" />
+  <img src="./assets/card-project-template-d.svg" width="49%" alt="Project card template D" />
+</p>
 
-<div align="center">
+<p align="center">
+  <img src="./assets/panel-current-focus-template.svg" width="100%" alt="Current focus panel template" />
+</p>
 
-<a href="https://github.com/Novacane">
-<img height="180" src="https://github-readme-stats.vercel.app/api?username=Novacane&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true&rank_icon=github&border_radius=14" alt="GitHub stats"/>
-</a>
-<a href="https://github.com/Novacane">
-<img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Novacane&layout=compact&theme=tokyonight&hide_border=true&border_radius=14" alt="Most used languages"/>
-</a>
+<p align="center">
+  <img src="./assets/panel-working-style-template.svg" width="100%" alt="Working style panel template" />
+</p>
 
-<br/>
+<p align="center">
+  <img src="./assets/divider-pulse.svg" width="100%" alt="" />
+</p>
 
-<img src="https://streak-stats.demolab.com?user=Novacane&theme=tokyonight&hide_border=true&border_radius=14" alt="GitHub contribution streak"/>
+## Quick start
 
-<br/>
+<p align="center">
+  <img src="./assets/section-installation.svg" width="100%" alt="Installation section banner" />
+</p>
 
-<img src="https://img.shields.io/badge/Now%20Learning-Clean%20Architecture-7F00FF?style=for-the-badge&logo=flutter&logoColor=white" alt="Now learning Clean Architecture"/>
-<img src="https://img.shields.io/badge/Next-Unit%20%26%20Widget%20Testing-3A47D5?style=for-the-badge&logo=dart&logoColor=white" alt="Next: testing"/>
-<br/>
-<img src="https://img.shields.io/badge/CI%2FCD-GitHub%20Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white" alt="CI/CD with GitHub Actions"/>
-<img src="https://img.shields.io/badge/Goal-Google%20Play%20Store-00D2FF?style=for-the-badge&logo=googleplay&logoColor=white" alt="Goal: publish on Google Play"/>
+1. Create or open your special GitHub profile repository:
+   `your-username/your-username`
 
-</div>
+2. Copy these files into it:
+   - `templates/PROFILE-README-TEMPLATE.md` → rename to `README.md`
+   - any assets from `assets/` that you want to use
 
-<div align="center">
+3. Replace:
+   - name
+   - username
+   - project links
+   - descriptions
+   - focus statements
+   - working style lines
 
-<!-- Summary cards (generated by the workflow in .github/workflows/stats.yml) -->
-<img src="https://raw.githubusercontent.com/Novacane/Novacane/main/profile-summary-card-output/tokyonight/3-stats.svg" alt="GitHub stats card"/>
-<br/>
-<img src="https://raw.githubusercontent.com/Novacane/Novacane/main/profile-summary-card-output/tokyonight/0-profile-details.svg" alt="Profile details"/>
-<br/>
-<img src="https://raw.githubusercontent.com/Novacane/Novacane/main/profile-summary-card-output/tokyonight/1-repos-per-language.svg" width="48%" alt="Top languages by repo"/>
-<img src="https://raw.githubusercontent.com/Novacane/Novacane/main/profile-summary-card-output/tokyonight/2-most-commit-language.svg" width="48%" alt="Top languages by commit"/>
-<br/>
-<img src="https://raw.githubusercontent.com/Novacane/Novacane/main/profile-summary-card-output/tokyonight/4-productive-time.svg" width="48%" alt="Commits by time of day"/>
+4. Commit and push.
 
-<br/><br/>
+5. Visit your GitHub profile and adjust the copy until the profile feels like **identity → work → focus → style → signals**.
 
-<!-- Isometric 3D contributions -->
-<img src="https://raw.githubusercontent.com/Novacane/Novacane/main/profile-3d-contrib/profile-night-rainbow.svg" width="100%" alt="3D contribution graph"/>
+## Template files
 
-</div>
+- `templates/PROFILE-README-TEMPLATE.md`
+- `templates/REPOSITORY-README-TEMPLATE.md`
+- `docs/SEO-CHECKLIST.md`
+- `docs/REPOSITORY-METADATA.md`
 
-<img src="https://capsule-render.vercel.app/api?type=waving&height=110&color=0:7F00FF,50:3A47D5,100:00D2FF&text=Contribution%20Activity&fontSize=36&fontColor=ffffff&fontAlignY=42&animation=fadeIn" width="100%" alt="Contribution Activity"/>
+## Recommended profile structure
 
-<div align="center">
+```text
+Hero
+Badges / typing line
+Divider
+Selected work cards
+Current focus panel
+Working style panel
+Profile signals / stats
+Tiny footer signal
+```
 
-<picture>
-<source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Novacane/Novacane/output/github-snake-dark.svg"/>
-<source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Novacane/Novacane/output/github-snake.svg"/>
-<img alt="Contribution Snake Animation" src="https://raw.githubusercontent.com/Novacane/Novacane/output/github-snake-dark.svg" width="100%"/>
-</picture>
+## Customization tips
 
-<!-- Pacman contribution graph -->
-<img src="https://raw.githubusercontent.com/Novacane/Novacane/pacman-output/pacman-contribution-graph-dark.svg" width="100%" alt="Pacman contribution graph"/>
+<p align="center">
+  <img src="./assets/section-customization.svg" width="100%" alt="Customization section banner" />
+</p>
 
-</div>
+- Use the **portrait frame** only if it strengthens your identity.
+- Keep playful GIFs small and near the bottom.
+- Put the best repositories before personality blocks.
+- Avoid large Markdown tables for visual layout.
+- Use the SVG panels to preserve a stable look in GitHub light mode.
+- Keep motion subtle: scan, pulse, dashed routes, soft glows.
 
-<img src="https://capsule-render.vercel.app/api?type=waving&height=110&color=0:7F00FF,50:3A47D5,100:00D2FF&text=Currently%20Learning&fontSize=36&fontColor=ffffff&fontAlignY=42&animation=fadeIn" width="100%" alt="Currently Learning"/>
+## Who this is for
 
-<div align="center">
-<img src="https://raw.githubusercontent.com/Novacane/Novacane/assets/learning.svg" width="100%" alt="Currently learning: Advanced Clean Architecture, Unit and Widget Testing, Dependency Injection (GetIt), Design Patterns, CI/CD, Performance Optimization, Advanced Flutter Development"/>
-</div>
+This kit is for developers who want a GitHub profile README template that feels closer to a polished developer portfolio README than a default badge wall.
 
-<img src="https://capsule-render.vercel.app/api?type=waving&height=110&color=0:7F00FF,50:3A47D5,100:00D2FF&text=Goals&fontSize=36&fontColor=ffffff&fontAlignY=42&animation=fadeIn" width="100%" alt="Goals"/>
+Use it when you want an animated GitHub profile with a strong SVG README banner, clean project cards, and a visual system that still works inside GitHub's real Markdown renderer. It is built for people who care about GitHub profile design but do not want to fight GitHub light mode, write unsupported CSS, or depend on fragile layout tricks.
 
-<div align="center">
-<img src="https://raw.githubusercontent.com/Novacane/Novacane/assets/goals.svg" width="100%" alt="Goals: build production-ready mobile applications, publish applications on Google Play Store, improve software engineering and problem-solving skills, contribute to open source projects, grow as a professional Flutter developer"/>
+If you are building a beautiful GitHub profile README, an aesthetic GitHub profile, or a cool GitHub profile README for your public work, this starter gives you a practical base: copy the template, edit the SVG text, replace the project links, and keep the page focused on identity, selected work, current focus, working style, and profile signals.
 
-<img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight" alt="Random dev quote"/>
+Repository-owner metadata, topic suggestions, social preview guidance, and search/discoverability notes live in `docs/SEO-CHECKLIST.md` and `docs/REPOSITORY-METADATA.md`.
 
-</div>
+## License
 
-<img src="https://capsule-render.vercel.app/api?type=waving&height=110&color=0:7F00FF,50:3A47D5,100:00D2FF&text=Let%27s%20Connect&fontSize=36&fontColor=ffffff&fontAlignY=42&animation=fadeIn" width="100%" alt="Let's Connect"/>
+MIT. Use it, remix it, and adapt it.
 
-<div align="center">
-
-<a href="https://www.linkedin.com/in/ahmed-reda-67575a3aa">
-<img src="https://img.shields.io/badge/LinkedIn-Connect%20with%20me-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
-</a>
-<a href="https://github.com/Novacane">
-<img src="https://img.shields.io/badge/GitHub-Follow%20me-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
-</a>
-
-<br/><br/>
-
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=17&duration=2800&pause=800&color=36BCF7&center=true&vCenter=true&width=650&height=45&lines=%E2%AD%90+Always+Learning.+Always+Building.;Thanks+for+visiting+my+profile%21+%F0%9F%92%99" alt="Animated closing message"/>
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:7F00FF,50:3A47D5,100:00D2FF&height=120&section=footer&animation=twinkling" width="100%" alt="Footer wave"/>
-
-</div>
+<p align="center">
+  <img src="./assets/footer-signal.svg" width="100%" alt="Footer signal" />
+</p>
