@@ -1,6 +1,6 @@
 <svg width="1120" height="360" viewBox="0 0 1120 360" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="title desc">
 <title id="title">Novacane / Django developer</title>
-<desc id="desc">17-year-old developer based in England studying at ESTEE Larnakas</desc>
+<desc id="desc">17-year-old developer based in Cyprus studying at ESTEE Larnakas</desc>
 
 
 <defs>
@@ -52,7 +52,7 @@
 </g>
 <text x="72" y="88" class="mono" fill="#7dd3fc" font-size="15" letter-spacing="2.6">~/novacane</text>
 <text x="72" y="144" class="sans" fill="#f8fafc" font-size="58" font-weight="900">Novacane</text>
-<text x="72" y="178" class="mono" fill="#a5b7ce" font-size="22">17-year-old Django developer · England</text>
+<text x="72" y="178" class="mono" fill="#a5b7ce" font-size="22">17-year-old Django developer · Cyprus</text>
 <text x="72" y="210" class="mono" fill="#eef5ff" font-size="17">Building practical web applications and database-driven systems.</text>
 <text x="72" y="244" class="mono" fill="#eef5ff" font-size="17">Currently studying software development at ESTEE Larnakas.</text>
 <g class="pulse" transform="translate(930 86)">
